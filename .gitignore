@@ -1,0 +1,8 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+.idea/
+
+# Chroma database folder (You don't want to push the heavy database either!)
+chroma_langchain_db/
